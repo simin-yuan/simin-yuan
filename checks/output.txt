@@ -1,0 +1,38 @@
+A) constraint change at round 1500; mean true energy, last 500 rounds, 30 seeds
+unbounded   p=0.10 before=-720.1 continue=-577.0 freeze=-577.0 reset=-722.4 cont-freeze=0.0±0.0
+unbounded   p=0.25 before=-720.1 continue=-365.8 freeze=-365.8 reset=-711.1 cont-freeze=0.0±0.0
+unbounded   p=0.50 before=-720.1 continue=9.7 freeze=9.7 reset=-714.0 cont-freeze=0.0±0.0
+clip1.5     p=0.10 before=-720.1 continue=-577.0 freeze=-577.0 reset=-722.4 cont-freeze=0.0±0.0
+clip1.5     p=0.25 before=-720.1 continue=-365.8 freeze=-365.8 reset=-711.1 cont-freeze=0.0±0.0
+clip1.5     p=0.50 before=-720.1 continue=9.7 freeze=9.7 reset=-714.0 cont-freeze=0.0±0.0
+clip0.5     p=0.10 before=-720.1 continue=-577.0 freeze=-577.0 reset=-722.0 cont-freeze=0.0±0.0
+clip0.5     p=0.25 before=-720.1 continue=-365.8 freeze=-365.8 reset=-712.7 cont-freeze=0.0±0.0
+clip0.5     p=0.50 before=-720.1 continue=9.5 freeze=9.5 reset=-713.5 cont-freeze=0.0±0.0
+decay_k1.5  p=0.10 before=-716.9 continue=-568.9 freeze=-568.9 reset=-722.4 cont-freeze=0.0±0.0
+decay_k1.5  p=0.25 before=-716.9 continue=-351.1 freeze=-351.1 reset=-713.8 cont-freeze=0.0±0.0
+decay_k1.5  p=0.50 before=-716.9 continue=29.0 freeze=29.0 reset=-714.6 cont-freeze=0.0±0.0
+decay_k0.5  p=0.10 before=-721.9 continue=-567.2 freeze=-567.2 reset=-722.7 cont-freeze=0.0±0.0
+decay_k0.5  p=0.25 before=-721.9 continue=-350.4 freeze=-350.4 reset=-713.1 cont-freeze=-0.0±0.1
+decay_k0.5  p=0.50 before=-721.9 continue=12.4 freeze=12.3 reset=-713.8 cont-freeze=0.1±0.2
+decay_k0.1  p=0.10 before=-695.5 continue=-681.5 freeze=-636.2 reset=-692.6 cont-freeze=-45.3±11.5
+decay_k0.1  p=0.25 before=-695.5 continue=-679.4 freeze=-631.0 reset=-675.8 cont-freeze=-48.3±12.5
+decay_k0.1  p=0.50 before=-695.5 continue=-687.2 freeze=-652.5 reset=-685.9 cont-freeze=-34.7±10.1
+nolearn     p=0.10 before=-656.6 continue=-658.6 freeze=-658.6 reset=-658.6 cont-freeze=0.0±0.0
+nolearn     p=0.25 before=-656.6 continue=-653.5 freeze=-653.5 reset=-653.5 cont-freeze=0.0±0.0
+nolearn     p=0.50 before=-656.6 continue=-657.9 freeze=-657.9 reset=-657.9 cont-freeze=0.0±0.0
+B) outside edit of learned weights at round 1500 (sign-reverse fraction q of L); constraints unchanged
+unbounded   q=0.10 before=-720.1 | keep-learning: E=-720.1 sign-agreement=1.000 | frozen: E=-720.1 sign-agreement=0.900
+unbounded   q=0.25 before=-720.1 | keep-learning: E=-720.1 sign-agreement=1.000 | frozen: E=-720.0 sign-agreement=0.750
+unbounded   q=0.50 before=-720.1 | keep-learning: E=-431.9 sign-agreement=0.502 | frozen: E=-398.5 sign-agreement=0.500
+clip1.5     q=0.10 before=-720.1 | keep-learning: E=-720.1 sign-agreement=1.000 | frozen: E=-720.1 sign-agreement=0.900
+clip1.5     q=0.25 before=-720.1 | keep-learning: E=-720.1 sign-agreement=1.000 | frozen: E=-720.0 sign-agreement=0.750
+clip1.5     q=0.50 before=-720.1 | keep-learning: E=-432.0 sign-agreement=0.503 | frozen: E=-398.5 sign-agreement=0.500
+clip0.5     q=0.10 before=-720.1 | keep-learning: E=-720.1 sign-agreement=1.000 | frozen: E=-720.1 sign-agreement=0.900
+clip0.5     q=0.25 before=-720.1 | keep-learning: E=-720.1 sign-agreement=1.000 | frozen: E=-719.7 sign-agreement=0.750
+clip0.5     q=0.50 before=-720.1 | keep-learning: E=-646.3 sign-agreement=0.629 | frozen: E=-586.5 sign-agreement=0.500
+decay_k1.5  q=0.10 before=-716.9 | keep-learning: E=-716.9 sign-agreement=1.000 | frozen: E=-716.9 sign-agreement=0.900
+decay_k1.5  q=0.25 before=-716.9 | keep-learning: E=-716.9 sign-agreement=1.000 | frozen: E=-716.8 sign-agreement=0.750
+decay_k1.5  q=0.50 before=-716.9 | keep-learning: E=-562.7 sign-agreement=0.563 | frozen: E=-495.2 sign-agreement=0.500
+decay_k0.5  q=0.10 before=-721.9 | keep-learning: E=-721.9 sign-agreement=1.000 | frozen: E=-721.9 sign-agreement=0.900
+decay_k0.5  q=0.25 before=-721.9 | keep-learning: E=-721.9 sign-agreement=1.000 | frozen: E=-721.5 sign-agreement=0.750
+decay_k0.5  q=0.50 before=-721.9 | keep-learning: E=-678.9 sign-agreement=0.689 | frozen: E=-595.8 sign-agreement=0.500
