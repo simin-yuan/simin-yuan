@@ -66,10 +66,29 @@ network that never learned.
 All numbers are in switching/results.txt (about 10 minutes on two cores). The
 "check" line compares the fast weight update with a brute-force one.
 
+## 5. Slow drift, then the original constraints put back (drift/)
+
+1500 resets on the original constraints, then 1500 resets during which 25% or
+50% of the pairs flip one by one. 30 seeds, alpha = 1e-6.
+
+- drift/drift.png: after every reset the state settles with learning off, and
+  its energy is measured on the current and on the original constraints
+  (lambda = 0.005). The network stays a little better than no learning on the
+  current constraints. Much of the rise on the original ones is expected, since
+  the state settles under the current ones; the dotted line shows this.
+- Original put back, memory frozen (lambda = 0.005): after 25% drift -657
+  against -653 without learning (22 of 30 seeds better); after 50% drift no
+  advantage.
+- At lambda = 0.0035 the head start is larger (-672 after 50% drift), but that
+  network had not followed the drift, and after 1500 resets of relearning it
+  ends behind a fresh one (-695 against -709).
+
+    python drift/run.py
+
 ## Limits
 
-Sections 1, 3 and 4 are exploratory and were not preregistered. One network size
-for sections 1, 3 and 4, one kind of constraint set, abrupt flips or slow drift
+Sections 1, 3, 4 and 5 are exploratory and were not preregistered. One network size
+for sections 1, 3, 4 and 5, one kind of constraint set, abrupt flips or slow drift
 only. Exact values in the C runs can shift slightly with compiler and CPU.
 
 License: GPL-3.0 (see LICENSE).

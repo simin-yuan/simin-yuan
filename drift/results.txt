@@ -1,0 +1,20 @@
+lambda=0.005 fraction=0.25 | original: before drift -678.8, put back (frozen) -656.7, never -652.8, better than never 22/30 | current after drift -662.5
+  relearn    1 resets: old memory -657.0  fresh -652.8
+  relearn   50 resets: old memory -660.0  fresh -652.8
+  relearn  200 resets: old memory -664.1  fresh -654.1
+  relearn 1500 resets: old memory -681.0  fresh -678.3
+lambda=0.005 fraction=0.5 | original: before drift -678.8, put back (frozen) -653.1, never -652.8, better than never 11/30 | current after drift -654.2
+  relearn    1 resets: old memory -653.2  fresh -652.8
+  relearn   50 resets: old memory -653.6  fresh -652.8
+  relearn  200 resets: old memory -655.5  fresh -654.1
+  relearn 1500 resets: old memory -678.8  fresh -678.3
+lambda=0.0035 fraction=0.25 | original: before drift -706.7, put back (frozen) -703.1, never -652.8, better than never 26/30 | current after drift -460.0
+  relearn    1 resets: old memory -703.2  fresh -652.8
+  relearn   50 resets: old memory -703.8  fresh -652.8
+  relearn  200 resets: old memory -705.0  fresh -655.6
+  relearn 1500 resets: old memory -709.1  fresh -708.7
+lambda=0.0035 fraction=0.5 | original: before drift -706.7, put back (frozen) -672.0, never -652.8, better than never 24/30 | current after drift -591.7
+  relearn    1 resets: old memory -672.1  fresh -652.8
+  relearn   50 resets: old memory -675.9  fresh -652.8
+  relearn  200 resets: old memory -682.8  fresh -655.6
+  relearn 1500 resets: old memory -694.9  fresh -708.7
