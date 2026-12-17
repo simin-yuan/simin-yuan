@@ -44,10 +44,32 @@ Bounded weights, stronger forgetting, and outside edits of the learned weights.
 
     gcc -O3 -march=native -ffast-math checks/checks.c -o checks.bin -lm && ./checks.bin
 
+## 4. Switching between two problems (switching/)
+
+After a suggestion by Froese: alternate between two constraint sets A and B,
+freeze, and test both from random states. Learning at every state update,
+30 pairs, forgetting once per reset. "Gain" is the energy advantage over a
+network that never learned.
+
+- Switching after every reset, alpha = 1e-6, lambda = 0.0035: all 30 pairs beat
+  never learning on A and on B, in both orders. The gain is small (13 to 15).
+- Controls: learning all the time on (A+B)/2, or on A+B, over lambda from 0.002
+  to 0.012. Never all 30 pairs; the best gain is about 3. At stronger forgetting
+  (lambda 0.0065 and above) switching gives almost nothing while A+B still gives
+  a little.
+- Block length, with alpha scaled with lambda to keep memory strength fixed
+  (lambda = 0.00175, 0.0035, 0.007): up to one half-life of the memory 26 to 30
+  of 30 pairs still gain on both; at two half-lives 20 to 25; at four, 2 to 4.
+
+    python switching/run.py
+
+All numbers are in switching/results.txt (about 10 minutes on two cores). The
+"check" line compares the fast weight update with a brute-force one.
+
 ## Limits
 
-Sections 1 and 3 are exploratory and were not preregistered. One network size
-for sections 1 and 3, one kind of constraint set, abrupt flips or slow drift
+Sections 1, 3 and 4 are exploratory and were not preregistered. One network size
+for sections 1, 3 and 4, one kind of constraint set, abrupt flips or slow drift
 only. Exact values in the C runs can shift slightly with compiler and CPU.
 
 License: GPL-3.0 (see LICENSE).
