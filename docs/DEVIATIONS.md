@@ -134,3 +134,7 @@ fails to produce a finite summary is reported as such and investigated; it is
 not silently dropped.
 
 
+
+## Rerun with independent random streams (17 December 2026)
+
+Tom Froese pointed out that in `code/core.py` the seed multiplier in `_seed_state` equalled the increment in `_next`, so consecutive seeds drew from the same stream shifted by one. The start state is now hashed. All Python runs (E1-E5, *_low, robustness) were repeated; `results/`, `docs/NUMBERS.md` and `figures/` hold the new values, and the earlier ones remain in the git history. The main results are unchanged; some best-value picks in flat regions and some small effects moved. The C runs were not affected.

@@ -51,9 +51,10 @@ def _rand_double(state):
 @njit(inline="always")
 def _seed_state(seed, tag):
     st = np.empty(1, dtype=np.uint64)
-    st[0] = (np.uint64(seed) * np.uint64(0x9E3779B97F4A7C15)
+    st[0] = (np.uint64(seed) * np.uint64(0x2545F4914F6CDD1D)
              + np.uint64(tag) * np.uint64(0xD1B54A32D192ED03)
              + np.uint64(0x123456789ABCDEF))
+    st[0] = _next(st)   # hashed start state: streams are not offsets of each other
     return st
 
 
